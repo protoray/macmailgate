@@ -1,0 +1,12 @@
+title: macmailgate
+description: >-
+  Local macOS IMAPS security proxy and multi-engine mail scanner for Apple Mail
+  (created with LLM assistance).
+theme: minima
+markdown: kramdown
+
+header_pages:
+  - index.md
+  - setup.md
+  - architecture.md
+  - security.md
