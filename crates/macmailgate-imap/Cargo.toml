@@ -1,0 +1,33 @@
+[package]
+name = "macmailgate-imap"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+async-trait.workspace = true
+base64.workspace = true
+bytes.workspace = true
+chrono.workspace = true
+hex.workspace = true
+lru = "0.19.2"
+macmailgate-core = { path = "../macmailgate-core" }
+macmailgate-ipc = { path = "../macmailgate-ipc" }
+rand.workspace = true
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "rustls"] }
+rustls.workspace = true
+rustls-pemfile.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-rustls.workspace = true
+tracing.workspace = true
+url = "2.5.9"
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
