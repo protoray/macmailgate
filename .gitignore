@@ -1,0 +1,27 @@
+# Rust / Cargo
+/target
+Cargo.lock
+.cargo-cache/
+
+# Swift / macOS
+macos/.build/
+macos/.swiftpm/
+macos/dist/
+*.dmg
+*.app
+*.dSYM/
+
+# Runtime / Secrets / Local DB
+*.sqlite
+*.sqlite*
+*.db
+*.key
+*.pem
+*.mobileconfig
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
